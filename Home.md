@@ -1,6 +1,6 @@
 ## Scala CITE manager
 
-Planned project to manage serialization/deserialization of CITE resources.
+Planned project to manage deserialization of CITE resources from various formats, and serialization to formats needed for scs.
 
 ###Objectives
 
