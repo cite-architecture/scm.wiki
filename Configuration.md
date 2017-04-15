@@ -20,15 +20,10 @@ Depending on what features of `scm` you use, you may also need to import one or 
     )
 
 
-On the JVM platform, converting local text repositories to CEX format or to `CiteLibrary` objects requires the `hocuspocus` java library, 
-
-), and `edu.holycross.shot.hocuspocus._`.   
-
-These are available from the nexus repository at beta.hppc.uh.edu.  E.g., with sbt, include these resolvers in your build file:
-
+On the JVM platform, converting local text repositories to CEX format or to `CiteLibrary` objects requires the `hocuspocus` java library, available from the nexus repository at beta.hppc.uh.edu.  That is, `import  edu.holycross.shot.hocuspocus._` in your code, and add this resolver to your build file:
 
     resolvers += "beta" at "http://beta.hpcc.uh.edu/nexus/content/repositories/releases"
 
+In your list of depedencies in your build.sbt, add version 2.1.5 of the library:
 
-
-        "edu.holycross.shot" % "hocuspocus" % "2.1.5"
+        libraryDependencies +=   "edu.holycross.shot" % "hocuspocus" % "2.1.5"
