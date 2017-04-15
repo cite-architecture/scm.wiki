@@ -1,3 +1,5 @@
+>(For complete information on how to create a `CiteLibrary` programmatically, see the API documentation.)
+
 **TBA**
 
 - use a CEX source.  See [CEX specification](https://github.com/cite-architecture/citedx/blob/master/docs/CEX.md)
