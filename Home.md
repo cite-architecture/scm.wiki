@@ -1,8 +1,5 @@
-# CITE library manager
+# CITE library manager: overview
 
-
-
-## Overview
 
 
 A `CiteLibrary` contains metadata about a repository, and may optionally contain `TextRepository` or other CITE repository objects.  Create a `CiteLibrary` from text formatted in CITE Exchange (`cex`) format, or use a `CiteRepositorySource` to create a `CiteRepository` from a file in `.cex` format.  See [examples](creating).
