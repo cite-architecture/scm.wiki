@@ -1,6 +1,6 @@
 **TBA**
 
-- use a CEX source
+- use a CEX source.  See [CEX specification](https://github.com/cite-architecture/citedx/blob/master/docs/CEX.md)
 - works in JS or JVM
 - must include `#!citelibrary` block
 - to include a TextRepository in the Library, must include *both* a `#!ctscatalog` and a `#ctsdata` block.
