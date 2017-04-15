@@ -4,9 +4,9 @@ To use `scm` in your own code or in scripts, import `edu.holycross.shot.scm._`. 
     resolvers += Resolver.jcenterRepo,
 
 
-and add `scm to your list of dependencies
+and add `scm` to your list of dependencies
 
-    libraryDependencies +=    "edu.holycross.shot" %%% "cex" % "VERSION"
+    libraryDependencies +=    "edu.holycross.shot" %%% "scm" % "VERSION"
 
 
 Depending on what features of `scm` you use, you may also need one or more of the following libraries, all of which are available from jcenter:
@@ -14,12 +14,13 @@ Depending on what features of `scm` you use, you may also need one or more of th
 
     libraryDependencies ++= Seq(
       "edu.holycross.shot.cite" %%% "xcite" % "VERSION", // CTS and CITE URN classes
-      "edu.holycross.shot" %%% "ohco2" % "VERSION", 
-        "edu.holycross.shot" %%% "citeobj" % "VERSION",
-        "edu.holycross.shot" %%% "cex" % VERSION"
+      "edu.holycross.shot" %%% "ohco2" % "VERSION",  // manipulation of OHCO2 texts
+      "edu.holycross.shot" %%% "citeobj" % "VERSION", // CITE Collections
+      "edu.holycross.shot" %%% "cex" % VERSION" // parser for CEX data
+    )
 
 
-), and `edu.holycross.shot.hocuspocus._`. 
+), and `edu.holycross.shot.hocuspocus._`.   
 
 These are available from the nexus repository at beta.hppc.uh.edu.  E.g., with sbt, include these resolvers in your build file:
 
