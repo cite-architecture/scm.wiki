@@ -20,18 +20,17 @@ To quote the  CEX specification,
 > The CITE Exchange format is a plain-text, line-oriented data format for serializing citable content following the models of the CITE Architecture. Distinct types of content are grouped in separate labelled blocks ... so that a single CEX source can integrate any content citable in the CITE Architecture.
 
 
-CEX is a very flexible format:  all blocks are optional, but to instantiate a CITE library, the CEX source *must* include  a`#!citelibrary` block.  You can find the full specification [here](https://github.com/cite-architecture/citedx/blob/master/docs/CEX.md), but 
+CEX is a very flexible format:  all blocks are optional.   You can find the full CEX specification [here](https://github.com/cite-architecture/citedx/blob/master/docs/CEX.md):  this page summarizes restrictions you must observe in your CEX data source in order to use it to create a `CiteLibrary` object.
 
 
-- to include a TextRepository in the Library, must include *both* a `#!ctscatalog` and a `#ctsdata` block.
-
-
-Code examples:
-
+1. The CEX source *must* include  a`#!citelibrary` block.
+2. To include a TextRepository in the library, you must include *both* a `#!ctscatalog` and a `#ctsdata` block.
+3.  To include a CiteCollectionRepository in the library, you must include *both* a `#!citecatalog` and a `#citedata` block.  (**Not yet implemnted in version 2.1**.)
 
 
 
 ## Examples of CEX files
-- link to example CEX files in `jvm/src/test/resources`
+
+The test data sources in the JVM subproject of this repository include examples of CEX files you can study: `jvm/src/test/resources/cex`
 
 
