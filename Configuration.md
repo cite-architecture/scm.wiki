@@ -19,7 +19,7 @@ Depending on what features of `scm` you use, you may also need to import one or 
       "edu.holycross.shot" %%% "cex" % VERSION" // parser for CEX data
     )
 
-**Hint**: you can check the most recent published version of each library from the maven repository listing [here](https://bintray.com/neelsmith/maven).
+>**Hint**: you can check the most recent published version of each library from the maven repository listing [here](https://bintray.com/neelsmith/maven).
 
 On the JVM platform, converting local text repositories to CEX format or to `CiteLibrary` objects requires the `hocuspocus` java library, available from the nexus repository at beta.hppc.uh.edu.  That is, `import  edu.holycross.shot.hocuspocus._` in your code, and add this resolver to your build file:
 
