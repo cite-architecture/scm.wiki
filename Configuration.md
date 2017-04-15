@@ -1,7 +1,7 @@
 
 To use `scm` in your own code or in scripts, import `edu.holycross.shot.scm._`.  `scm` is available from jcenter, so if you are using sbt, include jcenter in your list of resolvers like this;
 
-    resolvers += Resolver.jcenterRepo,
+    resolvers += Resolver.jcenterRepo
 
 
 and add `scm` to your list of dependencies
