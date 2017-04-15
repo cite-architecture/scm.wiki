@@ -9,7 +9,7 @@ and add `scm` to your list of dependencies
     libraryDependencies +=    "edu.holycross.shot" %%% "scm" % "VERSION"
 
 
-Depending on what features of `scm` you use, you may also need one or more of the following libraries, all of which are available from jcenter:
+Depending on what features of `scm` you use, you may also need to import one or more of the following libraries, all of which are available from jcenter:
 
 
     libraryDependencies ++= Seq(
@@ -19,6 +19,8 @@ Depending on what features of `scm` you use, you may also need one or more of th
       "edu.holycross.shot" %%% "cex" % VERSION" // parser for CEX data
     )
 
+
+On the JVM platform, converting local text repositories to CEX format or to `CiteLibrary` objects requires the `hocuspocus` java library, 
 
 ), and `edu.holycross.shot.hocuspocus._`.   
 
