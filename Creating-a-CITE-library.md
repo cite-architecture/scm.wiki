@@ -1,4 +1,4 @@
->(For complete information on how to create a `CiteLibrary` programmatically, see the API documentation.)
+(For complete information on how to create a `CiteLibrary` programmatically, see the API documentation.)
 
 
 ## Overview
