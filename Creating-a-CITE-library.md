@@ -3,7 +3,7 @@
 
 ## Overview
 
-The simplest way to create a `CiteLibrary` is from a data in CITE Exchange format (CEX). If `cex` is a string of data in CEF format, then you can create a new library like this:
+The simplest way to create a `CiteLibrary` is from data in CITE Exchange format (CEX). If `cex` is a string of data in CEF format, then you can create a new library like this:
 
     val citeLibrary = CiteLibrary(cex)
 
