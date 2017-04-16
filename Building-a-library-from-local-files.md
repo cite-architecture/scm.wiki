@@ -11,9 +11,11 @@ In version 2.1.1, local files may either be XML or Markdown.  For XML documents,
 
 To create a `TextRepository`, you specify the locations of these cataloging files and the root directory where your editions are found.  You may either pass these items directly to a constructor, like so:
 
-    val textRepository = TextRepository("jvm/src/test/resources/markdownrepository/inventory.xml",
+    val textRepository = TextRepository(
+       "jvm/src/test/resources/markdownrepository/inventory.xml",
        "jvm/src/test/resources/markdownrepository/citationconfig.xml",
-       "jvm/src/test/resources/markdownrepository/texts")
+       "jvm/src/test/resources/markdownrepository/texts"
+    )
 
 or you may define them in a properties files, and construct the repository object with it
 
