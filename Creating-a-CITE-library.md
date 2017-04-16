@@ -20,7 +20,7 @@ To quote the  CEX specification,
 > The CITE Exchange format is a plain-text, line-oriented data format for serializing citable content following the models of the CITE Architecture. Distinct types of content are grouped in separate labelled blocks ... so that a single CEX source can integrate any content citable in the CITE Architecture.
 
 
-CEX is a very flexible format:  all blocks are optional.   You can find the full CEX specification [here](https://github.com/cite-architecture/citedx/blob/master/docs/CEX.md):  this page summarizes restrictions you must observe in your CEX data source in order to use it to create a `CiteLibrary` object.
+CEX is a very flexible format:  all blocks are optional.   You can find the full CEX specification [here](https://github.com/cite-architecture/citedx/blob/master/docs/CEX-spec-1.0.md):  this page summarizes restrictions you must observe in your CEX data source in order to use it to create a `CiteLibrary` object.
 
 
 1. The CEX source *must* include  a`#!citelibrary` block.
