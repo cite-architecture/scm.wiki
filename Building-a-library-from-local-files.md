@@ -11,7 +11,7 @@ In version 2.1.1, local files may either be XML or Markdown.  For XML documents,
 
 To create a `TextRepository`, you specify the locations of these cataloging files and the root directory where your editions are found.  You may either pass these items directly to a constructor, like so:
 
-    val textRepository = TextRepository(
+    val textRepository = LocalFileConvert.textRepoFromFiles(
        "jvm/src/test/resources/markdownrepository/inventory.xml",
        "jvm/src/test/resources/markdownrepository/citationconfig.xml",
        "jvm/src/test/resources/markdownrepository/texts"
@@ -19,11 +19,9 @@ To create a `TextRepository`, you specify the locations of these cataloging file
 
 or you may define them in a properties files, and construct the repository object with it
 
+    val textRepository = textCexFromPropertiesFile(propertiesFile)
 
-- TextInventory and CitationConfiguration files validating against, and location of text editions in local file system
-- a single properties file identifying TextInventory, CitationConfiguration and base directory for text editions in local file system
-
-examples in
+You can find examples of online repositories with catalogs and properties files in the test data in these directories:
 
 - `jvm/src/test/resources/xmlrepository`
 - `jvm/src/test/resources/markdownrepository`
