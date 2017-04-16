@@ -5,6 +5,8 @@ On the JVM platform, the `LocalFileConverter` object can convert online data in 
 ## Building a Text Repository from local files
 
 
+
+
 To build a `TextRepository` object from local files, you must catalog your texts in two XML files:  a text inventory documents how the work hierarchy is labelled and cited;  a citation configuration file documents how the passage hierarchy is mapped onto a specific file format. These documents must validate against version 6.0 of the CTS schemas. 
 
 In version 2.1.1, local files may either be XML or Markdown.  For XML documents, you must specify what values in the document correspond to citation values.  For Markdown documents, the citation values are generated automatically from the document's structure. 
@@ -19,9 +21,24 @@ To create a `TextRepository`, you specify the locations of these cataloging file
 
 or you may define them in a properties files, and construct the repository object with it
 
-    val textRepository = textCexFromPropertiesFile(propertiesFile)
+    val textRepository = LocalFileConverter.textRepoFromPropertiesFile(propertiesFile)
+
+Of course you can serialize a `TextRepository` to CEX format, but as a shortcut, the `LocalFileConverter` offers functions to serialize a set of local files directly to CEX format.  Here too you may either specify the necessary parameters directly, like this:
+
+
+    val cex = LocalFileConverter.textCexFromFiles(
+       "jvm/src/test/resources/markdownrepository/inventory.xml",
+       "jvm/src/test/resources/markdownrepository/citationconfig.xml",
+       "jvm/src/test/resources/markdownrepository/texts"
+    )
+
+or with a reference to a properties file:
+
+
+    val cex = LocalFileConverter.textCexFromPropertiesFile(propertiesFile)
 
 You can find examples of online repositories with catalogs and properties files in the test data in these directories:
 
 - `jvm/src/test/resources/xmlrepository`
 - `jvm/src/test/resources/markdownrepository`
+
